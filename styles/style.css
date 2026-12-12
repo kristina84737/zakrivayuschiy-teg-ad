@@ -13,4 +13,8 @@
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+
+   font-variation-settings: var(--main-weight);
+  background-color: var(--backgroun-color);
+  color: var(--accent-color)
 }
