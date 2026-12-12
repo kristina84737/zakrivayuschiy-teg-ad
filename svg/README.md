@@ -1,1 +1,1 @@
-В этой папке будут храниться все необходимые SVG-файлы для сайта.
+https://github.com/kristina84737/zakrivayuschiy-teg-ad/edit/main/svg/README.md
